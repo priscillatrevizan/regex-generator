@@ -6,7 +6,8 @@
   "scripts": {
     "start": "http-server .",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "test:unit": "node tests/run-tests.js"
+    "test:unit": "node tests/run-tests.js",
+    "build": "tsc"
   },
   "keywords": [
     "regex",
