@@ -38,3 +38,6 @@ node_modules/
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# Compiled TypeScript files
+dist
